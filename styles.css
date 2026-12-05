@@ -656,7 +656,7 @@ section + section {
 
 .explore-card.gamedev::before {
     background-color: var(--navy-800);
-    background-image: url("images/game-jam-thumbnail.jpg");
+    background-image: url("images/ocarina-thumbnail.jpg");
 }
 
 .explore-card .explore-tag {
