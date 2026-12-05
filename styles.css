@@ -651,7 +651,7 @@ section + section {
 }
 
 .explore-card.engineering::before {
-    background-image: url("images/battlebot-cad.jpg");
+    background-image: url("images/midknight-3.jpg");
 }
 
 .explore-card.gamedev::before {
